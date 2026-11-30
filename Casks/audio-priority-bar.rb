@@ -1,6 +1,6 @@
 cask "audio-priority-bar" do
-  version "2.13.2"
-  sha256 "a821656a39ac2371207064351f8899166bef2b3851bfff2a1affbdc1defb5bc5"
+  version "2.13.3"
+  sha256 "de0db86ace84d84bdeeeb9a3a7fe909c46b91fdb98514081dfd5198c9deed438"
 
   url "https://github.com/camguillory/Audio-Priority-Bar/releases/download/v#{version}/AudioPriorityBar.zip"
   name "Audio Priority Bar"
